@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#071126" name="theme-color"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<title>Remy Trading — ICT &amp; IPDA • Formation &amp; Mentorat</title>
+<meta content="Programme haut de gamme : ICT, IPDA, psychologie, gestion du risque. Études de cas complètes. Coaching individuel et de groupe. XAUUSD (or), indices US/UE, paires majeures." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- JSON-LD: Organization + Course -->
+<script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"Remy Trading",
+    "url":"https://example.com/",
+    "logo":"https://example.com/logo.png",
+    "contactPoint": [{
+      "@type":"ContactPoint",
+      "contactType":"customer support",
+      "email":"r.bdss@icloud.com",
+      "availableLanguage":["fr","en"]
+    }],
+    "sameAs":[]
+  }
+  </script>
+<script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Course",
+    "name":"Programme ICT & IPDA — Formation & Mentorat",
+    "description":"Formation haut de gamme : lecture de la liquidité (ICT), delivery du prix (IPDA), psychologie disciplinée et gestion du risque. Focus indices US/UE, paires majeures et XAUUSD.",
+    "provider": {
+      "@type":"Organization",
+      "name":"Remy Trading",
+      "sameAs":"https://example.com/"
+    }
+  }
+  </script>
+<style>
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+}
+
+    :root{
+      --bg:#060e1a; --text:#eef4ff; --muted:#c2d0ea;
+      --accent:#2d6aff; --accent-2:#6aa8ff; --card:#0b1a33;
+      --gold: #f8e7b0; --goldA: rgba(248,231,176,.22); --goldB: rgba(248,231,176,.12);
+      --radius:16px; --w:1100px;
+      --shadow: 0 14px 40px rgba(45,106,255,.28);
+    }
+    *{box-sizing:border-box}
+    html,body{
+      margin:0;padding:0;background:#071126;
+      color:var(--text); font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+    }
+    a{color:var(--accent);text-decoration:none}
+    img{max-width:100%;height:auto}
+    .container{max-width:var(--w); margin:0 auto; padding:0 18px; text-align:center}
+    .section{padding:84px 0}
+    .title-xl{font-size:44px;line-height:1.12;margin:0 0 14px;font-weight:800;text-align:center; letter-spacing:-.02em}
+    .title-lg{font-size:32px;line-height:1.2;margin:0 0 12px;font-weight:800;text-align:center; letter-spacing:-.01em}
+    .title-md{font-size:22px;line-height:1.3;margin:0 0 10px;font-weight:800;text-align:center}
+    .lead{color:#d6e5ff;font-size:20px;line-height:1.6;max-width:920px;margin:12px auto 0;text-align:center}
+    p,li,summary,div,span{color:#e8f0ff;text-align:center}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;justify-items:center}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;justify-items:center}
+    .card{padding:22px;border-radius:14px;border:1px solid rgba(255,255,255,.08);
+      background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      max-width:960px;margin-left:auto;margin-right:auto}
+    .card.luxe{border-color:var(--goldA)}
+    img.thumb{border-radius:12px;border:1px solid rgba(255,255,255,.10);margin-bottom:14px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      border:1px solid rgba(255,255,255,.14);
+      background:linear-gradient(180deg, rgba(45,106,255,.25), rgba(45,106,255,.12));
+      color:white;padding:14px 18px;border-radius:14px;backdrop-filter:blur(6px);
+      transition:transform .2s ease,box-shadow .2s ease, background .2s ease; margin:4px; min-height:48px; min-width:48px}
+    .btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+    .btn.secondary{background:linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.04));}
+    .btn.primary{background:linear-gradient(180deg, var(--goldA), var(--goldB)); color:#0b1424; border-color:var(--goldA)}
+    .btn.primary:hover{background:linear-gradient(180deg, rgba(248,231,176,.3), rgba(248,231,176,.18))}
+    .tag{display:inline-block;padding:6px 10px;border-radius:10px;background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.08);color:#cfe0ff;margin:4px 6px;font-size:12px}
+    .tag.gold{background:rgba(248,231,176,.10); border-color:var(--goldA); color:#fff7d6}
+    .highlight{background:linear-gradient(90deg, rgba(248,231,176,.35), rgba(248,231,176,.08));
+      -webkit-box-decoration-break:clone; box-decoration-break:clone; padding:0 .25em; border-radius:.25em}
+    .list{display:flex;flex-direction:column;gap:8px;align-items:center}
+    .list .item{display:flex;gap:12px;align-items:flex-start;justify-content:center}
+    .icon{width:22px;height:22px;border-radius:6px;background:radial-gradient(circle at 30% 30%, #9ec1ff, #2d6aff 60%);box-shadow:inset 0 0 14px rgba(255,255,255,.18)}
+    details{padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,.08);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02))}
+    details summary{cursor:pointer;font-weight:700;margin:-4px 0 6px;text-align:center}
+    header.nav{position:sticky;top:0;z-index:40;background:rgba(6,14,26,.75);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+    header .inner{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px; padding:0 12px}
+    .brand{display:flex;gap:10px;align-items:center; font-weight:800}
+    .logo{width:34px;height:34px;border-radius:10px;background:
+       radial-gradient(circle at 30% 30%, #6aa8ff, #2d6aff 60%, #1240c4),
+       radial-gradient(120px 120px at 100% 0%, rgba(248,231,176,.35), transparent);
+      box-shadow:0 8px 24px rgba(45,106,255,.5), inset 0 0 24px rgba(255,255,255,.18)}
+    .nav-cta{display:flex;gap:8px;align-items:center}
+    .lang{font-size:12px;opacity:.8}
+    footer{padding:60px 0;border-top:1px solid rgba(255,255,255,.08);
+      background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.05))}
+    .note{font-size:12px;color:#c2d0ea}
+
+    /* Futuristic vibe */
+    .hero-glow{position:relative;isolation:isolate}
+    .hero-glow::before{
+      content:"";position:absolute;inset:-80px -20px -40px -20px;z-index:-1;
+      background:
+        radial-gradient(600px 300px at 50% -20%, rgba(106,168,255,.12), transparent 60%),
+        radial-gradient(500px 260px at 80% 10%, rgba(45,106,255,.14), transparent 60%),
+        radial-gradient(800px 400px at 10% 10%, rgba(248,231,176,.12), transparent 60%);
+      filter:blur(10px);
+    }
+    .neon{box-shadow:0 0 0 0 rgba(45,106,255,.0);transition:box-shadow .25s ease, transform .25s ease}
+    .neon:hover{transform:translateY(-2px);box-shadow:0 10px 40px rgba(45,106,255,.45), 0 0 60px rgba(106,168,255,.25) inset}
+    .btn.neon:hover{box-shadow:0 10px 40px rgba(45,106,255,.55), 0 0 0 1px rgba(255,255,255,.1) inset}
+
+    .gradient-title{
+      background:linear-gradient(90deg,#dbe7ff,#6aa8ff,#2d6aff,#9ec1ff,#f8e7b0,#f8e7b0);
+      background-size:300% 100%;
+      -webkit-background-clip:text;background-clip:text;color:#dbe7ff;
+      animation:shift 10s ease infinite
+    }
+    @keyframes shift{0%{background-position:0 0}50%{background-position:100% 0}100%{background-position:0 0}}
+
+    /* Animated border for cards */
+    .card.fancy{position:relative}
+    .card.fancy::before{
+      content:"";position:absolute;inset:0;border-radius:14px;padding:1px;
+      background:linear-gradient(120deg, rgba(106,168,255,.28), var(--goldA));
+      -webkit-mask:linear-gradient(#0000 0, #000 0) content-box, linear-gradient(#000 0, #000 0);
+      -webkit-mask-composite:xor;mask-composite:exclude;
+      pointer-events:none;animation:borderPulse 8s ease-in-out infinite;
+    }
+    @keyframes borderPulse{0%,100%{opacity:.28}50%{opacity:.65}}
+
+    /* Soft float animation for images */
+    .float{animation:float 8s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+    /* Emphasis animation for important lines */
+    .pulse{animation:pulse 3.2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{text-shadow:0 0 0 rgba(248,231,176,0)}50%{text-shadow:0 0 18px rgba(248,231,176,.35)}}
+
+    /* Starfield overlay (very subtle on mobile) */
+    body::before{
+      content:"";position:fixed;inset:0;pointer-events:none;
+      background-image:
+        radial-gradient(2px 2px at 20% 30%, rgba(255,255,255,.10), transparent),
+        radial-gradient(1.5px 1.5px at 70% 60%, rgba(255,255,255,.06), transparent),
+        radial-gradient(2px 2px at 40% 80%, rgba(255,255,255,.05), transparent);
+      animation:drift 60s linear infinite;opacity:.18
+    }
+    @keyframes drift{from{transform:translateY(0)}to{transform:translateY(-40px)}}
+
+    /* Prefer reduced motion */
+    @media (prefers-reduced-motion: reduce){
+      .gradient-title{animation:none}
+      .float{animation:none}
+      .pulse{animation:none}
+      body::before{animation:none}
+    }
+
+    /* iPhone / mobile tweaks */
+    @media(max-width:980px){
+      .grid-3{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .title-xl{font-size:32px}
+      .title-lg{font-size:26px}
+      .lead{font-size:18px}
+      .section{padding:60px 0}
+      header .inner{height:60px}
+      .container{padding:0 14px}
+    }
+    @media(max-width:420px){
+      .title-xl{font-size:28px}
+      .title-lg{font-size:24px}
+      .lead{font-size:16px; line-height:1.55}
+      .btn{width:100%}
+      .tag{font-size:11px}
+    }
+    /* Touch: dampen heavy shadows on iOS */
+    @supports (-webkit-touch-callout: none) {
+      .btn:hover{transform:none; box-shadow:none}
+      .neon:hover{transform:none; box-shadow:none}
+    }
+
+    /* Form styles */
+    form{max-width:720px;margin:0 auto}
+    .field{display:flex;flex-direction:column;gap:6px;margin:8px 0;text-align:left}
+    .field label{font-size:13px;color:#cfe0ff}
+    .field input, .field textarea{
+      padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.05);color:#eaf1ff; font-size:16px
+    }
+    .field textarea{min-height:120px;resize:vertical}
+    .disclaimer{opacity:.9;font-size:12px;color:#c2d0ea;margin-top:10px}
+
+    /* Cookie banner */
+    .cookie-banner{
+      position:fixed; left:12px; right:12px; bottom:12px; z-index:99;
+      background:rgba(7,17,38,.92); border:1px solid rgba(255,255,255,.12);
+      border-radius:14px; padding:14px; backdrop-filter:blur(10px);
+      display:none
+    }
+    .cookie-actions{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:8px}
+  
+/* === ANALYSICT logo integration (animated) === */
+.logo-wrap{position:relative; width:42px; height:42px; border-radius:12px; overflow:visible;
+  filter: drop-shadow(0 4px 16px rgba(88,130,255,.45)); perspective:500px}
+.logo-img{width:100%; height:100%; object-fit:contain; border-radius:12px;
+  animation:logoGlow 5.6s ease-in-out infinite}
+.logo-wrap::after{ /* soft light sweep */
+  content:""; position:absolute; inset:-2px; border-radius:14px; pointer-events:none;
+  background:linear-gradient(120deg, rgba(248,231,176,0) 30%, rgba(248,231,176,.35) 50%, rgba(248,231,176,0) 70%);
+  transform:translateX(-120%) rotate(2deg);
+  animation:logoSweep 12s ease-in-out infinite;
+  mix-blend-mode:screen; opacity:.65
+}
+.brand{display:flex;gap:12px;align-items:center; font-weight:800}
+.brand-name{transition:text-shadow .35s ease, color .35s ease}
+.brand-name:hover{color:#fff7d6; text-shadow:0 0 18px rgba(248,231,176,.35)}
+.logo-wrap:hover .logo-img{transform:rotate3d(1,1,0,8deg) scale(1.03); transition:transform .35s ease}
+
+@keyframes logoGlow{
+  0%,100%{filter:drop-shadow(0 0 0 rgba(106,168,255,0))}
+  50%{filter:drop-shadow(0 0 18px rgba(106,168,255,.55)) drop-shadow(0 0 10px rgba(248,231,176,.35))}
+}
+@keyframes logoSweep{
+  0%{transform:translateX(-130%) rotate(2deg)}
+  6%{transform:translateX(130%) rotate(2deg)}
+  100%{transform:translateX(130%) rotate(2deg)}
+}
+@media (max-width:420px){
+  .logo-wrap{width:34px; height:34px; border-radius:10px}
+}
+@media (prefers-reduced-motion: reduce){
+  .logo-img{animation:none}
+  .logo-wrap::after{animation:none}
+}
+
+
+/* === Tesla-like Futuristic Enhancements === */
+
+/* Background parallax glow & light streams */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(45,106,255,0) 0%, rgba(45,106,255,0.05) 50%, rgba(45,106,255,0) 100%),
+    linear-gradient(270deg, rgba(248,231,176,0) 0%, rgba(248,231,176,0.04) 50%, rgba(248,231,176,0) 100%);
+  background-size: 300% 100%;
+  animation: lightFlow 20s linear infinite;
+  mix-blend-mode: screen;
+}
+@keyframes lightFlow {
+  0% { background-position: 0 0; }
+  100% { background-position: 300% 0; }
+}
+
+/* Hero parallax layers */
+.hero-glow::after {
+  content: "";
+  position: absolute;
+  inset: -80px;
+  background: radial-gradient(800px 400px at 50% 0%, rgba(255,255,255,.03), transparent);
+  transform: translateY(0);
+  animation: heroParallax 10s ease-in-out infinite alternate;
+}
+@keyframes heroParallax {
+  0% { transform: translateY(0px); }
+  100% { transform: translateY(12px); }
+}
+
+/* Glow & luxury gradient text */
+.gradient-title {
+  text-shadow: 0 0 12px rgba(106,168,255,0.25), 0 0 18px rgba(248,231,176,0.2);
+}
+
+/* Premium CTA button effects */
+.btn.primary, .btn.neon {
+  position: relative;
+  overflow: hidden;
+}
+.btn.primary::before, .btn.neon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid transparent;
+  background: linear-gradient(120deg, rgba(248,231,176,0.6), rgba(45,106,255,0.6));
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  animation: borderSweep 3s linear infinite;
+}
+@keyframes borderSweep {
+  0% { transform: translateX(-100%); opacity: 0; }
+  30% { opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+
+/* Card hover glow */
+.card.fancy:hover {
+  box-shadow: 0 0 24px rgba(106,168,255,0.35), 0 0 32px rgba(248,231,176,0.25);
+  transform: translateY(-4px);
+  transition: all 0.4s ease;
+}
+
+/* Section reveal animation */
+.section { opacity: 1; transform: translateY(0); }
+.section.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Smooth icon glow */
+.icon {
+  box-shadow: 0 0 8px rgba(45,106,255,0.4);
+  transition: box-shadow 0.3s ease;
+}
+.icon:hover {
+  box-shadow: 0 0 16px rgba(248,231,176,0.4);
+}
+.btn-static:hover {
+  transform: none;
+  box-shadow: none;
+  background: linear-gradient(180deg, var(--goldA), var(--goldB));
+}
+.brand-sub {
+  font-size: 11px;
+  color: var(--muted);
+  opacity: 0.85;
+  margin-top: -4px;
+}
+header.nav .btn-static {
+  font-size: 13px;
+  padding: 10px 14px;
+  min-height: 40px;
+}
+</style>
+</head>
+<body>
+<header class="nav">
+<div class="container inner">
+<div class="brand"><div class="logo-wrap">
+
+
+<svg width="42" height="42" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="grad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#6aa8ff;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#2d6aff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1240c4;stop-opacity:1" />
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Fond -->
+  <rect width="42" height="42" rx="12" fill="url(#grad)" filter="url(#glow)" />
+  <!-- Bougies japonaises dorées -->
+  <g stroke="#f8e7b0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bougie 1 -->
+    <line x1="14" y1="26" x2="14" y2="16" />
+    <rect x="12" y="18" width="4" height="6" fill="#f8e7b0" />
+    <!-- Bougie 2 -->
+    <line x1="21" y1="28" x2="21" y2="12" />
+    <rect x="19" y="14" width="4" height="10" fill="#f8e7b0" />
+    <!-- Bougie 3 -->
+    <line x1="28" y1="24" x2="28" y2="8" />
+    <rect x="26" y="10" width="4" height="8" fill="#f8e7b0" />
+    <!-- Courbe haussière -->
+    <path d="M10 24 Q16 18, 22 16 Q26 14, 30 10" fill="none" stroke="#f8e7b0" stroke-width="2" />
+  </g>
+</svg>
+
+
+</div><span class="brand-name">Remy</span>
+<span class="brand-sub">Trader FX</span></div>
+<div class="nav-cta">
+<a class="btn primary btn-static" href="#contact">📞 Écrire par email</a>
+<a class="btn secondary" href="https://wa.me/33650180621?text=Bonjour%20Remy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20votre%20formation%20ICT%20%26%20IPDA.%20Pouvez-vous%20m%27envoyer%20plus%20d%27informations%20%3F" rel="noopener" target="_blank">💬 WhatsApp</a>
+</div>
+</div>
+</header>
+<!-- 1. HERO -->
+<section class="section hero-glow" id="hero">
+<div class="container">
+<span class="tag gold">ICT • IPDA • Indices US/UE • XAUUSD</span>
+<h1 class="title-xl gradient-title">Arrête de chasser des signaux.<br/>Maîtrise un <em class="highlight">processus</em> qui tient dans le temps.</h1>
+<p class="lead">Programme <span class="highlight">haut de gamme</span> pour traders exigeants : lecture de la liquidité (ICT), delivery du prix (IPDA), psychologie disciplinée et gestion du risque. Focus : indices liquides, paires majeures et <strong class="highlight">or (XAUUSD)</strong>.</p>
+<p class="note pulse" style="margin-top:30px; margin-bottom:30px">Prochaine cohorte : <strong class="highlight">30 septembre</strong> — places limitées.</p>
+</div>
+</section>
+<!-- 2. POURQUOI ÇA ÉCHOUE -->
+<section class="section" id="why-fail">
+<div class="container">
+<h2 class="title-lg gradient-title">Pourquoi <span style="color:#f8e7b0">beaucoup échouent</span> ?</h2>
+<p class="lead">Ce qui bloque <span class="highlight">9 traders sur 10</span>, quel que soit l’actif.</p>
+<div class="grid-3">
+<div class="card fancy">
+<div class="title-md">Pas de cadre</div>
+<p>Sans règles (quand <em>ne pas</em> trader, invalidation, risque fixe), les décisions deviennent aléatoires.</p>
+</div>
+<div class="card fancy">
+<div class="title-md">Trop d’indicateurs</div>
+<p>Bruit visuel et contradictions. Sans logique de liquidité ni timing, les signaux isolés se contredisent.</p>
+</div>
+<div class="card fancy">
+<div class="title-md">Psy &amp; Risque</div>
+<p>Overtrading, FOMO, vengeance ; sizing incohérent et revue inexistante.</p>
+</div>
+</div>
+<p class="note">Notre réponse : <strong>processus mesurable</strong> (R‑multiples), <strong>checklists</strong>, limites “no‑trade”, <strong>revue hebdo structurée</strong>.</p>
+</div>
+</section>
+<!-- 3. DIFFÉRENCIATEURS -->
+<section class="section" id="why-us">
+<div class="container">
+<h2 class="title-lg gradient-title">Ce qui nous <span class="highlight">différencie</span></h2>
+<div class="grid-3">
+<div class="card fancy">
+<div class="title-md">Méthodologie structurée</div>
+<p>Cartographie HTF → filtre IPDA → déclencheur LTF → gestion du risque.<br/><span class="highlight">Règles d’invalidation</span>, cas d’école, checklists livrées.</p>
+</div>
+<div class="card fancy">
+<div class="title-md">Coaching 1:1 et groupe</div>
+<p>Blocages individuels (1:1) + revue de cas en groupe : feedback concret, objectifs hebdo, accountability.</p>
+</div>
+<div class="card fancy">
+<div class="title-md">Zéro signaux magiques</div>
+<p>0% alertes “buy/sell”, 100% autonomie : <span class="highlight">lecture de la liquidité</span> &amp; gestion du risque.</p>
+</div>
+</div>
+<div style="margin-top:12px">
+<span class="tag gold">Indices US/UE</span><span class="tag">Paires majeures</span><span class="tag">Matières premières</span><span class="tag gold">XAUUSD</span>
+</div>
+</div>
+</section>
+<!-- 4. CONCEPTS & PILIERS -->
+<section class="section" id="concepts">
+<div class="container">
+<h2 class="title-lg gradient-title">Piliers &amp; Concepts — <span class="highlight">ICT &amp; IPDA</span></h2>
+<div class="grid-2">
+<div class="card"><div class="title-md">ICT : liquidité &amp; inefficiences</div><p>Equal highs/lows, swings, <strong>FVG</strong> (Fair Value Gaps), <strong>OB</strong> (Order Blocks), sessions. Où la liquidité s’accumule et comment elle est prise.</p></div>
+<div class="card"><div class="title-md">IPDA : delivery du prix</div><p>Efficience du mouvement, alternance <strong>expansion/rotation</strong>, vitesse relative. Si la delivery est chaotique → <strong class="highlight">no trade</strong>.</p></div>
+<div class="card"><div class="title-md">Structures de marché</div><p><strong>BOS/CHOCH</strong>, retrace dans FVG, entrée sur OB LTF avec invalidation claire.</p></div>
+<div class="card"><div class="title-md">Institutionnel &amp; interbancaire</div><p>Fenêtres temporelles, comportements récurrents de flux, cycles de prix.</p></div>
+</div>
+</div>
+</section>
+<!-- 5. ÉTUDES DE CAS -->
+<!-- 6. ROADMAP -->
+<section class="section" id="roadmap">
+<div class="container">
+<h2 class="title-lg gradient-title">Roadmap — 7 semaines</h2>
+<div class="grid-3">
+<div class="card"><div class="title-md">S1–S2 • Bases ICT</div><p>Cartographie HTF, liquidité, FVG/OB, sessions. Exercices guidés. <em class="highlight">Livrables :</em> checklists + exercices annotés.</p></div>
+<div class="card"><div class="title-md">S3–S4 • IPDA &amp; MTF</div><p>Delivery du prix, efficience vs chaos, structure multi‑timeframe, déclencheurs LTF. <em class="highlight">Livrables :</em> canevas IPDA + cas guidés.</p></div>
+<div class="card"><div class="title-md">S5–S6 • Psychologie &amp; Risque</div><p>Protocoles anti‑biais, journaling, R‑multiples, sorties partielles &amp; trailing. <em class="highlight">Livrables :</em> template journal + plan de risque.</p></div>
+<div class="card"><div class="title-md">S7 • Perfectionnement</div><p>Cas complexes, revue profonde, plan d’action personnalisé.</p></div>
+<div class="card"><div class="title-md">Après • Suivi</div><p>Coaching individuel &amp; groupe pour consolider dans le temps.</p></div>
+</div>
+<div style="margin-top:16px">
+<a class="btn primary neon" href="#contact">📞 Réserver un appel — 15 min</a>
+<a class="btn neon" href="https://wa.me/33650180621?text=Bonjour%20Remy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20votre%20formation%20ICT%20%26%20IPDA.%20Pouvez-vous%20m%27envoyer%20plus%20d%27informations%20%3F" rel="noopener" target="_blank">💬 Rejoindre via WhatsApp</a>
+<a class="btn secondary" href="mailto:r.bdss@icloud.com?subject=Demande%20d%27information%20Formation%20ICT%20%26%20IPDA&body=Bonjour%20Remy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20votre%20formation.%20Pouvez-vous%20m%27envoyer%20plus%20d%27informations%20%3F">📩 Écrire par email</a>
+</div>
+</div>
+</section>
+<!-- 7. FAQ -->
+<section class="section container" id="value-expertise">
+<h2 class="title-xl gradient-title">Nos Forces &amp; Expertise</h2>
+<div class="grid-2">
+<div class="card luxe fancy">
+<h3 class="title-md">Expertise ICT &amp; IPDA</h3>
+<p>Des méthodes de lecture de marché avancées, affinées par des années de pratique, intégrant l’ICT et l’IPDA pour un trading de précision.</p>
+</div>
+<div class="card luxe fancy">
+<h3 class="title-md">Mentorat Personnalisé</h3>
+<p>Accompagnement sur mesure adapté à votre profil, vos objectifs et votre disponibilité, pour un apprentissage ciblé et efficace.</p>
+</div>
+<div class="card luxe fancy">
+<h3 class="title-md">Gestion de Risque Optimisée</h3>
+<p>Des stratégies de money management éprouvées pour protéger votre capital et maximiser vos performances à long terme.</p>
+</div>
+<div class="card luxe fancy">
+<h3 class="title-md">Focus Psychologie</h3>
+<p>Développement d’une discipline de fer et d’une mentalité gagnante pour résister aux pressions du marché.</p>
+</div>
+</div>
+</section>
+<section class="section container" id="expertise-details" style="margin-top:84px;">
+<h2 class="title-xl gradient-title">Valorisation de l’Expertise</h2>
+<p class="lead">Notre méthodologie repose sur l’observation fine des marchés, l’analyse multi-timeframes et la recherche constante de confluences. Chaque stratégie est testée, validée et adaptée aux conditions actuelles pour offrir des résultats concrets et durables.</p>
+</section>
+<section class="section container" id="study-details" style="margin-top:84px;">
+<h2 class="title-xl gradient-title">Analyses Stratégiques</h2>
+<div class="grid-2">
+<div class="card luxe fancy">
+<h3 class="title-md">Analyse de Tendances</h3>
+<p>Étude approfondie des cycles de marché pour identifier les phases de distribution, d’accumulation et d’impulsion.</p>
+</div>
+<div class="card luxe fancy">
+<h3 class="title-md">Lecture de la Liquidité</h3>
+<p>Identification des zones clés où la liquidité est concentrée, pour anticiper les mouvements majeurs.</p>
+</div>
+<div class="card luxe fancy">
+<h3 class="title-md">Optimisation des Points d’Entrée</h3>
+<p>Approche méthodique pour repérer les entrées à haute probabilité, avec un risque minimal et un rendement optimal.</p>
+</div>
+</div>
+</section>
+<section class="section container" id="learning-outcomes" style="margin-top:84px;">
+<h2 class="title-xl gradient-title">Ce que vous allez apprendre</h2>
+<ul class="list">
+<li class="item"><div class="icon"></div> Lecture avancée de la liquidité et repérage des zones de prise de position.</li>
+<li class="item"><div class="icon"></div> Analyse multi-timeframe pour comprendre le contexte global et intraday.</li>
+<li class="item"><div class="icon"></div> Détection et utilisation des zones de confluence.</li>
+<li class="item"><div class="icon"></div> Gestion du risque et optimisation des sorties.</li>
+<li class="item"><div class="icon"></div> Stratégies pour maintenir une discipline mentale forte.</li>
+</ul>
+</section>
+<section class="section" id="faq">
+<div class="container">
+<h2 class="title-lg gradient-title">FAQ (extrait)</h2>
+<details class="faq-item"=""><summary>Faites-vous des signaux ?</summary><p>Non. Zéro signaux. On forme des traders autonomes.</p></details>
+<details class="faq-item"><summary>Débutant accepté ?</summary><p>Oui, progression guidée et exercices pratiques.</p></details>
+<details class="faq-item"><summary>Quels marchés ?</summary><p>Indices US/UE, paires majeures, matières premières, focus XAUUSD.</p></details>
+<details class="faq-item"><summary>Temps à investir ?</summary><p>Environ 5–8h/sem au départ : étude, pratique, revue.</p></details>
+</div>
+<details class="faq-item">
+<summary>Quelle plateforme utilisez-vous pour vos analyses ?</summary>
+<p>Nous utilisons TradingView avec des templates futuristes personnalisés.</p>
+</details>
+<details class="faq-item">
+<summary>Combien de temps dure chaque étude de cas en vidéo ?</summary>
+<p>En moyenne 15 à 20 minutes, avec explications complètes et visuels détaillés.</p>
+</details>
+<details class="faq-item">
+<summary>Est-ce que je peux reproduire ces setups en réel ?</summary>
+<p>Oui, les setups sont inspirés du marché réel, mais il est important d’adapter à votre profil et gestion du risque.</p>
+</details>
+<details class="faq-item">
+<summary>Les graphiques sont-ils interactifs ?</summary>
+<p>Sur notre plateforme interne, oui. Sur le site, ils sont affichés en images haute résolution.</p>
+</details>
+<details class="faq-item">
+<summary>Est-ce que vous expliquez la psychologie derrière les trades ?</summary>
+<p>Oui, chaque étude inclut un volet psychologique sur la prise de décision.</p>
+</details>
+<details class="faq-item">
+<summary>Proposez-vous des backtests dans vos études de cas ?</summary>
+<p>Oui, certains setups sont analysés avec des backtests pour valider la stratégie.</p>
+</details>
+<details class="faq-item">
+<summary>Est-ce que je peux poser des questions après avoir vu une étude ?</summary>
+<p>Oui, vous pouvez nous contacter directement ou via nos sessions Q&amp;A.</p>
+</details>
+<details class="faq-item">
+<summary>Les trades sont-ils pris en compte dans vos statistiques de performance ?</summary>
+<p>Oui, chaque trade présenté est ajouté à nos statistiques pour plus de transparence.</p>
+</details>
+</section>
+<!-- 7.5 FORMULAIRE CONTACT RAPIDE -->
+<section class="section" id="contact">
+<div class="container">
+<h2 class="title-lg gradient-title">Dis-moi où tu en es</h2>
+<p class="lead">Je te réponds sous <span class="highlight">24–48 h</span> ouvrées.</p>
+<form id="leadForm">
+<div class="field">
+<label for="nom">Prénom et nom</label>
+<input id="nom" name="Nom" placeholder="Ex. Alex Martin" required="" type="text"/>
+</div>
+<div class="field">
+<label for="email">Ton email</label>
+<input id="email" name="Email" placeholder="exemple@domaine.com" required="" type="email"/>
+</div>
+<div class="field">
+<label for="tel">Ton WhatsApp (optionnel)</label>
+<input id="tel" name="Téléphone" placeholder="+33 6 ..." type="tel"/>
+</div>
+<div class="field">
+<label for="msg">Message</label>
+<textarea id="msg" name="Message" placeholder="Dis-moi ce que tu veux améliorer et tes objectifs."></textarea>
+</div>
+<div class="field">
+  <label for="objets">Quels sont tes objectifs et motivations, et tes disponibilités pour l'appel ?</label>
+  <textarea id="objets" name="Objectifs" placeholder="Ex. Devenir rentable sur XAUUSD, disponible en soirée..."></textarea>
+</div>
+
+<button class="btn primary" type="submit">📨 Envoyer la demande</button>
+<div class="disclaimer">Éducation uniquement. Ceci n’est pas un conseil en investissement.</div>
+<p class="note" id="submitHint" style="display:none;margin-top:8px"></p>
+</form>
+</div>
+</section>
+<!-- 8. CTA FINAL -->
+<section class="section" id="cta-final">
+<div class="container">
+<h2 class="title-lg gradient-title">Prêt à penser comme un pro ?</h2>
+<p class="lead">Rejoins une approche claire, mesurable et disciplinée. Zéro promesse, 100% processus.</p>
+<div style="display:flex;gap:12px;justify-content:center;margin-top:12px;flex-wrap:wrap">
+<a class="btn primary neon" href="#contact">📞 Réserver un appel — 15 min</a>
+<a class="btn neon" href="https://wa.me/33650180621?text=Bonjour%20Remy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20votre%20formation%20ICT%20%26%20IPDA.%20Pouvez-vous%20m%27envoyer%20plus%20d%27informations%20%3F" rel="noopener" target="_blank">💬 WhatsApp</a>
+<a class="btn secondary" href="mailto:r.bdss@icloud.com?subject=Demande%20d%27information%20Formation%20ICT%20%26%20IPDA&body=Bonjour%20Remy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20votre%20formation.%20Pouvez-vous%20m%27envoyer%20plus%20d%27informations%20%3F">📩 Email</a>
+</div>
+<p class="note" style="margin-top:10px">Email : r.bdss@icloud.com • WhatsApp : +33 6 50 18 06 21</p>
+</div>
+</section>
+<footer>
+<div class="container">
+<p class="note">Éducation uniquement. Ceci n’est pas un conseil en investissement. Les marchés comportent un risque de perte en capital.</p>
+<p class="note"><a href="#mentions" style="color:#fff7d6"><a href="#privacy" style="color:#fff7d6">Politique de confidentialité</a> • <a href="#cookies" style="color:#fff7d6">Cookies</a></a></p>
+</div>
+</footer>
+<!-- LEGALS & PRIVACY (simple sections) -->
+<section class="section" id="privacy">
+<div class="container">
+<h2 class="title-lg gradient-title">Politique de confidentialité</h2>
+<div class="card">
+<p>Nous collectons les informations que vous soumettez via le formulaire (nom, email, message, téléphone). Elles sont utilisées pour répondre à vos demandes et ne sont pas vendues à des tiers.</p>
+<p>Conformément au RGPD, vous pouvez demander l’accès, la rectification ou la suppression de vos données en écrivant à <a href="mailto:r.bdss@icloud.com?subject=Demande%20d%27information%20Formation%20ICT%20%26%20IPDA&body=Bonjour%20Remy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20votre%20formation.%20Pouvez-vous%20m%27envoyer%20plus%20d%27informations%20%3F">r.bdss@icloud.com</a>.</p>
+</div>
+</div>
+</section>
+<section class="section" id="cookies">
+<div class="container">
+<h2 class="title-lg gradient-title">Cookies</h2>
+<div class="card">
+<p>Par défaut, aucun cookie de tracking n’est déposé. Si vous acceptez, nous pourrons activer des mesures d’audience anonymisées (ex. analytics). Vous pouvez modifier votre choix à tout moment.</p>
+<button class="btn secondary" id="resetCookies" type="button">🔁 Réafficher la bannière cookies</button>
+</div>
+</div>
+</section>
+<!-- Cookie banner -->
+<div aria-label="Bannière de consentement aux cookies" aria-live="polite" class="cookie-banner" id="cookieBanner" role="dialog">
+<div class="note" style="text-align:left">
+    Nous utilisons des cookies nécessaires au fonctionnement du site. Avec votre accord, nous pourrons activer des mesures d’audience <em>anonymisées</em> pour améliorer l’expérience.
+  </div>
+<div class="cookie-actions">
+<button class="btn secondary" id="cookieReject" type="button">Refuser</button>
+<button class="btn primary" id="cookieAccept" type="button">Accepter</button>
+</div>
+</div>
+<script>
+  // --- Cookie banner logic ---
+  const BKEY = "cookieConsent-v1";
+  const banner = document.getElementById('cookieBanner');
+  function showBanner(){ banner.style.display='block'; }
+  function hideBanner(){ banner.style.display='none'; }
+  function saveConsent(val){ try{ localStorage.setItem(BKEY, val); }catch(e){} }
+  function getConsent(){ try{ return localStorage.getItem(BKEY);}catch(e){ return null; } }
+  const acceptBtn = document.getElementById('cookieAccept');
+  const rejectBtn = document.getElementById('cookieReject');
+  acceptBtn?.addEventListener('click', ()=>{ saveConsent('accepted'); hideBanner(); enableAnalytics(true); });
+  rejectBtn?.addEventListener('click', ()=>{ saveConsent('rejected'); hideBanner(); enableAnalytics(false); });
+  if(!getConsent()){ showBanner(); }
+  document.getElementById('resetCookies')?.addEventListener('click', ()=>{ localStorage.removeItem(BKEY); showBanner(); });
+
+  // Placeholder analytics (disabled until accepted)
+  function enableAnalytics(on){
+    if(on){
+      // Here you could dynamically load your analytics script only after consent:
+      // const s = document.createElement('script'); s.src='https://example-analytics.com/script.js'; document.head.appendChild(s);
+      console.log("Analytics enabled (placeholder).");
+    } else {
+      console.log("Analytics disabled.");
+    }
+  }
+  if(getConsent()==='accepted'){ enableAnalytics(true); }
+
+  // --- Form handling ---
+  // On submit: build a WhatsApp message to your number, and also prepare a mailto fallback.
+  // Note: For privacy/security, WhatsApp cannot auto-send without user confirmation.
+  const form = document.getElementById('leadForm');
+  const hint = document.getElementById('submitHint');
+  form?.addEventListener('submit', (e)=>{
+    e.preventDefault();
+    const nom = document.getElementById('nom').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const tel = document.getElementById('tel').value.trim();
+    const msg = document.getElementById('msg').value.trim();
+    const objectifs = document.getElementById('objets').value.trim();
+
+    const composed =
+`Nouvelle demande (site Remy Trading):
+Nom: ${nom}
+Email: ${email}
+WhatsApp: ${tel || '—'}
+Message: ${msg || '—'}`;
+
+    // Try WhatsApp deep link to your number:
+    const phone = "33650180621"; // your number without leading +
+    const waUrl = "https://wa.me/" + phone + "?text=" + encodeURIComponent(composed);
+
+    // Mailto fallback:
+    const subject = encodeURIComponent("Demande — Appel 15 min (site)");
+    const body = encodeURIComponent(composed);
+    const mailtoUrl = "mailto:r.bdss@icloud.com?subject=Demande%20d%27information%20Formation%20ICT%20%26%20IPDA&body=Bonjour%20Remy%2C%20je%20suis%20int%C3%A9ress%C3%A9(e)%20par%20votre%20formation.%20Pouvez-vous%20m%27envoyer%20plus%20d%27informations%20%3F?subject=" + subject + "&body=" + body;
+
+    // Heuristic: if on mobile, open WhatsApp; else open mailto, and show both options link.
+    const isMobile = /Android|iPhone|iPad|iPod|Windows Phone/i.test(navigator.userAgent);
+    if(isMobile){
+      window.location.href = waUrl;
+      hint.style.display = 'block';
+      hint.innerHTML = 'Si WhatsApp ne s’ouvre pas, <a href="'+waUrl+'">clique ici</a> ou <a href="'+mailtoUrl+'">envoie par email</a>.';
+    } else {
+      window.location.href = mailtoUrl;
+      hint.style.display = 'block';
+      hint.innerHTML = 'Email prêt à envoyer. Ou <a href="'+waUrl+'" target="_blank" rel="noopener">ouvrir WhatsApp Web</a>.';
+    }
+    form.reset();
+  });
+</script>
+
+<script>
+document.addEventListener('scroll', () => {
+  document.querySelectorAll('.section').forEach(sec => {
+    const rect = sec.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 80) {
+      sec.classList.add('revealed');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
